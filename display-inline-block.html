@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagramação Com HTML E CSS</title>
+    <style>
+        div{
+            background-color: aqua;
+            width: 10em;
+        }
+        span{
+            background-color: deeppink;
+            width: 10em;
+            /* Elemento inline não permite definição de largura. Você pode definir porém ele não será aplicado */
+            padding: 2em;
+            display:inline-block;
+            /* O Inline-Block é o meio termo entre o Inline e o Block. O inline-block irá permitir largura, padding e elementos ao lado assim como o Inline. Block não permite elementos ao lado, já o Inline permite. */
+            /*  */
+        }
+    </style>
+</head>
+<body>
+    <h1>display-inline-block</h1>
+
+    <div>TAG de DIV</div>
+    alguma coisa
+    <span>TAG de SPAN</span> Alguma coisa depois do span
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eaque consectetur corrupti ab perspiciatis repudiandae repellendus odit sunt nostrum doloribus. Quisquam est nihil mollitia beatae inventore blanditiis sit, nobis omnis placeat.</p>
+</body>
+</html>
